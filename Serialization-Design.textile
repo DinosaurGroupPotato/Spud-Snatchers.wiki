@@ -1,24 +1,5 @@
-The save format is csv. A two character identifier shows which type of data a line is.\
+The save format is csv. A two character identifier shows which type of data a line is.
 
-Load Unit Test c#
+Load Unit Test c# link
 
-[TestMethod]
-        public void TestLoad()
-        {
-            using (StreamReader loadTest = File.OpenText("LoadTest.txt"))
-            {
-                string[] data = loadTest.ReadLine().Split(',');
-                if(data[0] == "this")
-                {
-                    Assert.IsTrue(data[1] == "is" && data[2] == "a");
-                }
-                if(data[0] == "test")
-                {
-                    Assert.IsTrue(data[1] == "save");
-                }
-                if(data[0] == "00")
-                {
-                    Assert.IsTrue(data[1] == "170" && data[2] == "06");
-                }
-            }
-        }
+https://github.com/DinosaurGroupPotato/Spud-Snatchers/blob/master/UnitTestProject1/SpudTest.cs
