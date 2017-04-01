@@ -58,14 +58,15 @@ The player character.
 
 ## Enemy
 
-Description Sentence
+The Dastardly opponents of Ida Homer. Can hurt the player
 
 ### Instance Variables
-
-* 
+* LocationX: The x coordinate of this enemy.
+* LocationY: The y coordinate of this enemy.
 
 ### Methods
-*  
+*  Jump: Moves the enemy up and down.
+*  Walk: Moves the enemy left and right.
 
 # Obstacle
 
