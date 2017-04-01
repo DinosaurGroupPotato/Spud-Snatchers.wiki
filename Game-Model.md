@@ -1,4 +1,4 @@
-<![UML Design Document](https://cloud.githubusercontent.com/assets/26416770/24573620/ad1bf378-1653-11e7-85b3-67ddaded40bf.JPG)
+<![UML Design Document](https://cloud.githubusercontent.com/assets/26416770/24574141/4493a4c8-165c-11e7-87ec-15ead11e2e4b.JPG)
 
 # Main Page
 
