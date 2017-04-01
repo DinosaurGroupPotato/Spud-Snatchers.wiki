@@ -26,7 +26,7 @@ Creates an instance of the Game Platform class and controls game play. Responsib
 * Deserialize: Loads the game from a game save file.
 * DisplayEnvironment: Displays the world.
 * DisplayHighscores: Shows the highscore list.
-* LevelProgressA
+* LevelProgressAdvance: Move to the newt level.
 * Serialize: Saves the game state to a file.
 * UpdateScores: Adds a new score to the high score list.
 
