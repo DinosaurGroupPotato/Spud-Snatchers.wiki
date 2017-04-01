@@ -2,14 +2,14 @@
 
 # Main Page
 
-Description Sentence
+The main visuals for the game.
 
 ### Instance Variables
 
-* 
+* None
 
 ### Methods
-*  
+*  LoadEnvironment: sets up the visuals for the game
 
 
 # Game Controller 
