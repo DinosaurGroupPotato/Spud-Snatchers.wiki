@@ -43,9 +43,21 @@ Maintains the state of the game and tracks object locations and actions.
 
 # Character
 
+The parent class that Homer and Enemy inherit from
+
+### Instance Variables
+
+* LocationX: To be defined by children classes
+* LocationY: To be defined by children classes
+
+### Methods
+*  Jump: To be defined by children classes
+*  Walk: To be defined by children classes
+
+
 ## Homer
 
-The player character.
+The player's character, Ida Homer
 
 ### Instance Variables
 
@@ -55,10 +67,12 @@ The player character.
 ### Methods
 *  Jump: Moves the player up and down.
 *  Walk: Moves the player left and right.
+*  Attack: Deals damage to enemies.
+*  Grab: Collects collectible objects.
 
 ## Enemy
 
-The Dastardly opponents of Ida Homer. Can hurt the player
+The dastardly opponents of Ida Homer. Can hurt the player
 
 ### Instance Variables
 * LocationX: The x coordinate of this enemy.
