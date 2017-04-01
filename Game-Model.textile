@@ -2,7 +2,17 @@
 
 h1. Main Page
 
-h1. Game Controller
+h1. Game Controller 
+
+Creates an instance of the Game Platform class and controls game play. Responsible for View side of Model-View.
+
+*. Game Platform: The stage the player and enemies appear on.
+*. MainCharacter: The player's character.
+*. Enemies: List of enemies the player encounters.
+*. Potatoes: List of potatoes to be collected by player.
+*. CourseObjects: List of Walls, Platforms, and Damaging Objects on stage.
+
+h1. Game Platform
 
 h1. Character
 
