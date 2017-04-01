@@ -1,16 +1,13 @@
-<https://cloud.githubusercontent.com/assets/26416770/24573620/ad1bf378-1653-11e7-85b3-67ddaded40bf.JPG>(Game Design UML)
+<![UML Design Document](https://cloud.githubusercontent.com/assets/26416770/24573620/ad1bf378-1653-11e7-85b3-67ddaded40bf.JPG)
 
 # Main Page
 
-The main visuals for the game.
+Contains the "View" portion of the code.
 
-### Instance Variables
-
-* None
-
-### Methods
-*  LoadEnvironment: sets up the visuals for the game
-
+## Methods
+* LoadEnvoronment: Loads a level into the game.
+* MainPage: Constructor for the class.
+* PageLoaded: Called when the page is first loaded.
 
 # Game Controller 
 
@@ -18,14 +15,20 @@ Creates an instance of the Game Platform class and controls game play. Responsib
 
 ### Instance Variables
 
-* Game Platform: The stage the player and enemies appear on.
+* GamePlatform: The stage the player and enemies appear on.
 * MainCharacter: The player's character.
 * Enemies: List of enemies the player encounters.
 * Potatoes: List of potatoes to be collected by player.
 * CourseObjects: List of Walls, Platforms, and Damaging Objects on stage.
 
 ### Methods
-*  
+* AddToObjects: Adds a object to the list of model objects.
+* Deserialize: Loads the game from a game save file.
+* DisplayEnvironment: Displays the world.
+* DisplayHighscores: Shows the highscore list.
+* LevelProgressA
+* Serialize: Saves the game state to a file.
+* UpdateScores: Adds a new score to the high score list.
 
 # Game Platform
 
