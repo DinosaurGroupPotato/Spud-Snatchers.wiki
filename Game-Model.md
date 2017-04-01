@@ -126,5 +126,6 @@ Displays a list of player names, their times, and point scores for the 8 top-sco
 
 ### Methods
 * HighScoreList: Populates list of previous high scores onto High Score List
+* HighScoreEntry: Changes PlayerName, Time, and Score to the values to be added to the High Score List
 * AddEntry: Adds new high score to list, removes lowest entry from list if list exceeds 8 entries
 * Reset: Removes all high scores from list and replaces with default entries; used for cheat mode to guarantee high score
