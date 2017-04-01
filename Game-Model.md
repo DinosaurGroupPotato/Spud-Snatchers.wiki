@@ -70,14 +70,15 @@ The Dastardly opponents of Ida Homer. Can hurt the player
 
 # Obstacle
 
-Description Sentence
+Base class for the various obstacles in the game.
 
 ### Instance Variables
 
-* 
+* LocationX: The x location of the obstacle center
+* LocationY: The y location of the obstacle center
 
 ### Methods
-*  
+*  GetLocation: returns the location of the obstacle.
 
 ## Wall
 
