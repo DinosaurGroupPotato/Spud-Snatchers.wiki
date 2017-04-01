@@ -29,14 +29,14 @@ Creates an instance of the Game Platform class and controls game play. Responsib
 
 # Game Platform
 
-Description Sentence
+Maintains the state of the game and tracks object locations and actions.
 
 ### Instance Variables
 
-* 
+* player: the player character as an object
 
 ### Methods
-*  
+*  Setup: initializes the game objects
 
 # Character
 
