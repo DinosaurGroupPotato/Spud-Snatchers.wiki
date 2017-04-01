@@ -108,7 +108,7 @@ Description Sentence
 
 # High Score
 
-Description Sentence
+Displays a list of player names, their times, and point scores for the 8 top-scoring players.
 
 ### Instance Variables
 
