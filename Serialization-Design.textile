@@ -1,12 +1,9 @@
 The save format is csv. A two character identifier shows which type of data a line is.  
-Load Unit Test c# link  
-https://github.com/DinosaurGroupPotato/Spud-Snatchers/blob/master/UnitTestProject1/SpudTest.cs  
+"Unit Test":https://github.com/DinosaurGroupPotato/Spud-Snatchers/blob/master/UnitTestProject1/SpudTest.cs  
   
-GameController.cs  
-https://github.com/DinosaurGroupPotato/Spud-Snatchers/blob/master/SpudSnatch/Model/GameController.cs
+"GameController.cs": https://github.com/DinosaurGroupPotato/Spud-Snatchers/blob/master/SpudSnatch/Model/GameController.cs
 
-Serialization folder
-https://github.com/DinosaurGroupPotato/Spud-Snatchers/tree/master/SpudSnatch/Model/Serialization
+"Serialization folder":https://github.com/DinosaurGroupPotato/Spud-Snatchers/tree/master/SpudSnatch/Model/Serialization
 
 
 
