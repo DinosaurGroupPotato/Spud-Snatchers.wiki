@@ -1,1 +1,21 @@
 !https://cloud.githubusercontent.com/assets/26416770/24573620/ad1bf378-1653-11e7-85b3-67ddaded40bf.JPG(Game Design UML)!
+
+#Main Page
+
+#Game Controller
+
+#Character
+
+##Homer
+
+##Enemy
+
+#Obstacle
+
+##Wall
+
+##Platform Obstacle
+
+##Damaging Obstacle
+
+#High Score
