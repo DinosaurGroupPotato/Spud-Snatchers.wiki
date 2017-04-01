@@ -118,7 +118,11 @@ Displays a list of player names, their times, and point scores for the 8 top-sco
 
 ### Instance Variables
 
-* 
+* PlayerName: Stores player name to be added to High Score List
+* Time: Stores time player completed game in to be added to High Score List
+* Score: Stores score player achieved to be added to High Score List
 
 ### Methods
-*  
+* HighScoreList: Populates list of previous high scores onto High Score List
+* AddEntry: Adds new high score to list, removes lowest entry from list if list exceeds 8 entries
+* Reset: Removes all high scores from list and replaces with default entries; used for cheat mode to guarantee high score
