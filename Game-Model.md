@@ -4,11 +4,11 @@
 
 Description Sentence
 
-## Instance Variables
+### Instance Variables
 
 * 
 
-## Methods
+### Methods
 *  
 
 
@@ -16,7 +16,7 @@ Description Sentence
 
 Creates an instance of the Game Platform class and controls game play. Responsible for View side of Model-View.
 
-## Instance Variables
+### Instance Variables
 
 * Game Platform: The stage the player and enemies appear on.
 * MainCharacter: The player's character.
@@ -24,18 +24,18 @@ Creates an instance of the Game Platform class and controls game play. Responsib
 * Potatoes: List of potatoes to be collected by player.
 * CourseObjects: List of Walls, Platforms, and Damaging Objects on stage.
 
-## Methods
+### Methods
 *  
 
 # Game Platform
 
 Description Sentence
 
-## Instance Variables
+### Instance Variables
 
 * 
 
-## Methods
+### Methods
 *  
 
 # Character
@@ -44,75 +44,75 @@ Description Sentence
 
 Description Sentence
 
-## Instance Variables
+### Instance Variables
 
 * 
 
-## Methods
+### Methods
 *  
 
 ## Enemy
 
 Description Sentence
 
-## Instance Variables
+### Instance Variables
 
 * 
 
-## Methods
+### Methods
 *  
 
 # Obstacle
 
 Description Sentence
 
-## Instance Variables
+### Instance Variables
 
 * 
 
-## Methods
+### Methods
 *  
 
 ## Wall
 
 Description Sentence
 
-## Instance Variables
+### Instance Variables
 
 * 
 
-## Methods
+### Methods
 *  
 
 ## Platform Obstacle
 
 Description Sentence
 
-## Instance Variables
+### Instance Variables
 
 * 
 
-## Methods
+### Methods
 *  
 
 ## Damaging Obstacle
 
 Description Sentence
 
-## Instance Variables
+### Instance Variables
 
 * 
 
-## Methods
+### Methods
 *  
 
 # High Score
 
 Description Sentence
 
-## Instance Variables
+### Instance Variables
 
 * 
 
-## Methods
+### Methods
 *  
