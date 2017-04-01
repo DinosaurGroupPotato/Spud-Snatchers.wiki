@@ -1,1 +1,1 @@
-https://github.com/DinosaurGroupPotato/Spud-Snatchers/blob/master/SpudSnatch/SpudDiagram.cd
+![Game design](https://drive.google.com/open?id=0B8R2gc0yRFVGRmltdGU3bDVUd00)
