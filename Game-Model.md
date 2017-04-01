@@ -45,14 +45,16 @@ Maintains the state of the game and tracks object locations and actions.
 
 ## Homer
 
-Description Sentence
+The player character.
 
 ### Instance Variables
 
-* 
+* LocationX: The x coordinate of the player.
+* LocationY: The y coordinate of the player.
 
 ### Methods
-*  
+*  Jump: Moves the player up and down.
+*  Walk: Moves the player left and right.
 
 ## Enemy
 
