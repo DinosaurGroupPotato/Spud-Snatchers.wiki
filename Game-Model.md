@@ -78,36 +78,39 @@ Description Sentence
 
 ## Wall
 
-Description Sentence
+An obstacle that the player cannot walk through.
 
 ### Instance Variables
 
-* 
+* LocationX: The x location of the obstacle center
+* LocationY: The y location of the obstacle center
 
 ### Methods
-*  
+*  GetLocation: returns the location of the obstacle.
 
 ## Platform Obstacle
 
-Description Sentence
+An obstacle that the player can stand on.
 
 ### Instance Variables
 
-* 
+* LocationX: The x location of the obstacle center
+* LocationY: The y location of the obstacle center
 
 ### Methods
-*  
+*  GetLocation: returns the location of the obstacle.
 
 ## Damaging Obstacle
 
-Description Sentence
+An obstacle that damages the player when he gets too close.
 
 ### Instance Variables
 
-* 
+* LocationX: The x location of the obstacle center
+* LocationY: The y location of the obstacle center
 
 ### Methods
-*  
+*  GetLocation: returns the location of the obstacle.
 
 # High Score
 
