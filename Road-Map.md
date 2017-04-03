@@ -2,29 +2,35 @@
 What features to implement, by who, and when.
 
 ## Alpha (Due 4/5):
-* Required, incomplete: Title screen -Boye
-* Required, incomplete: In-game screen -Longacre
-* Optional, incomplete: Sounds -Fleisher
-* Required, incomplete: Potato objects -Fleisher
-* Required, incomplete: Scoring -Boye
+|Feature:|Developer|Implementation|Status|
+|--------------------|----------|----------|----------|
+|Title screen|Boye|Required|Incomplete|
+|In-game screen|Longacre|Required|Incomplete|
+|Sounds|Fleisher|Optional|Incomplete|
+|Potato objects|Fleisher|Required|Incomplete|
+|Scoring|Boye|Required|Incomplete|
 
 ## Beta (Due 4/12):
-* Required, incomplete: Help screen -Boye
-* Required, incomplete: High-score screen -Boye
-* Required, incomplete: About screen -Boye
-* Required, incomplete: Cheat mode -Longacre
-* Optional, incomplete: Level saving -Fleisher
-* Optional, incomplete: Moving platforms -Longacre
-* Optional, incomplete: Bigger potatoes -Fleisher
-* Optional, incomplete: Poisonous potatoes -Fleisher
+|Feature:|Developer|Implementation|Status|
+|--------------------|----------|----------|----------|
+|Help screen|Boye|Required|Incomplete|
+|High-score screen|Boye|Required|Incomplete|
+|About screen|Boye|Required|Incomplete|
+|Cheat mode|Longacre|Required|Incomplete|
+|Level saving|Fleisher|Optional|Incomplete|
+|Moving platforms|Longacre|Optional|Incomplete|
+|Bigger potatoes|Fleisher|Optional|Incomplete|
+|Poisonous potatoes|Fleisher|Optional|Incomplete|
 
 ## Release Candidate (Due 4/19):
-* Optional, incomplete: Animated characters -Boye
-* Optional, incomplete: Enemies -Fleisher
-* Optional, incomplete: Cross-platform - Longacre
-* Optional, incomplete: Networked multiplayer -Boye
-* Optional, incomplete: Ladders -Fleisher
-* Optional, incomplete: Potato peeler spikes -Fleisher
-* Optional, incomplete: Spud guns -Fleisher
-* Optional, incomplete: Randomized levels -Longacre
-* Optional, incomplete: Level editor -Boye
+|Feature:|Developer|Implementation|Status|
+|--------------------|----------|----------|----------|
+|Animated characters|Boye|Optional|Incomplete|
+|Enemies|Fleisher|Optional|Incomplete|
+|Cross-platform|Longacre|Optional|Incomplete|
+|Networked multiplayer|Boye|Optional|Incomplete|
+|Ladders|Fleisher|Optional|Incomplete|
+|Potato peeler spikes|Fleisher|Optional|Incomplete|
+|Spud guns|Fleisher|Optional|Incomplete|
+|Randomized levels|Longacre|Optional|Incomplete|
+|Level editor|Boye|Optional|Incomplete|
