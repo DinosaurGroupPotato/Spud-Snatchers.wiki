@@ -1,4 +1,4 @@
-# Harrison Fleisher's Journal
+# Harrison Fleisher's Journal (username alkabek)
 
 ## Activity Times  
  Discussed potential ideas for the game - 30 minutes  
