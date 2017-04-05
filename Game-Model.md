@@ -11,11 +11,11 @@ Contains the "View" portion of the code.
 
 # Game Controller 
 
-Creates an instance of the Game Platform class and controls game play. Responsible for View side of Model-View.
+Creates an instance of the Game Platform class and controls game play. 
 
 ### Instance Variables
 
-* GamePlatform: The stage the player and enemies appear on.
+* Level: The stage the player and enemies appear on.
 * MainCharacter: The player's character.
 * Enemies: List of enemies the player encounters.
 * Potatoes: List of potatoes to be collected by player.
@@ -30,7 +30,7 @@ Creates an instance of the Game Platform class and controls game play. Responsib
 * Serialize: Saves the game state to a file.
 * UpdateScores: Adds a new score to the high score list.
 
-# Game Platform
+# Level
 
 Maintains the state of the game and tracks object locations and actions.
 
