@@ -15,6 +15,7 @@
 |4/5|Updated Wiki Game Design| .5 hours |
 |4/5|Reworked Serialization several times|3 hours|
 |4/5|Personal bug solving (personal accounts conflicting)|1 hour|
+|4/5|Attempted Movement error fixes| .15 hours|
+|4/5|Recored alpha video, wrote alpha README update|.5 hours|
   
-  
-Total: 13.42 hours
+Total: 14.07 hours
