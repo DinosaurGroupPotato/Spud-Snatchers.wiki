@@ -73,18 +73,17 @@ The player's character, Ida Homer
 * None
 
 ### Methods
-*  Jump: Moves the player up and down.
-*  Walk: Moves the player left and right.
-*  Attack: Deals damage to enemies.
-*  Grab: Collects collectible objects. ***NOT IMPLEMENTED YET***
+* Jump: Moves the player up and down.
+* Walk: Moves the player left and right.
+* Serialize: Saves homer's data.
+* De-serialize: Loads homer's data.
 
 ## Enemy
 
 The dastardly opponents of Ida Homer. Can hurt the player
 
 ### Instance Variables
-* LocationX: The x coordinate of this enemy.
-* LocationY: The y coordinate of this enemy.
+* None
 
 ### Methods
 *  Jump: Moves the enemy up and down.
@@ -119,24 +118,20 @@ An obstacle that the player cannot walk through.
 An obstacle that the player can stand on.
 
 ### Instance Variables
-
-* LocationX: The x location of the obstacle center
-* LocationY: The y location of the obstacle center
+* none
 
 ### Methods
-*  GetLocation: returns the location of the obstacle.
+* none
 
 ## Damaging Obstacle
 
 An obstacle that damages the player when he gets too close.
 
 ### Instance Variables
-
-* LocationX: The x location of the obstacle center
-* LocationY: The y location of the obstacle center
+* none
 
 ### Methods
-*  GetLocation: returns the location of the obstacle.
+*  none
 
 # High Score
 
