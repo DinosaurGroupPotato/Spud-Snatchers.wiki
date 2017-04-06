@@ -2,17 +2,17 @@
 
 ## Gameplay
 The game will start at a title screen which will have six different options:
-* New: Start a new game
-* Load: Start a saved game
-* Save: Save the most recently played game
+* New Game: Start a new game
+* Load Game: Start a saved game
+* Save Game: Save the most recently played game
 * High Scores: Display a list of the best Spud Snatchers
 * Help: Display information about how to play the game
 * About: Display information about the developers of the game
 
 When the user clicks on the "New" option, the game will prompt for a level of difficulty:
 * Easy: No harmful objects or enemies in the game
-* Medium: Some potato peeler spikes and less-inteligent enemies
-* Hard: Both potato peeler spikes and poisonous potatos and more intelligent enemies
+* Medium: Some potato peeler spikes and less-intelligent enemies
+* Hard: Both potato peeler spikes and poisonous potatoes and more intelligent enemies
 
 Once the user has chosen his difficulty level, the game will begin. The player will then maneuver around the level, collecting potatoes and avoiding enemies while trying to get to the exit door as fast as possible. The user can earn points by collecting potatoes and finishing the level in a reasonably fast time. Once the exit door is reached, if the players score is high enough, they will be able to enter their name into the high score list.
 
