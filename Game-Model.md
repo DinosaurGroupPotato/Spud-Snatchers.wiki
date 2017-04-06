@@ -16,9 +16,7 @@ Creates an instance of the Game Platform class and controls game play.
 ### Instance Variables
 
 * Level: The stage the player and enemies appear on.
-* MainCharacter: The player's character.
-* Enemies: List of enemies the player encounters.
-* Potatoes: List of potatoes to be collected by player.
+
 * CourseObjects: List of Walls, Platforms, and Damaging Objects on stage.
 
 ### Methods
@@ -37,9 +35,14 @@ Maintains the state of the game and tracks object locations and actions.
 ### Instance Variables
 
 * player: the player character as an object
+* enemies: List of enemies the player encounters.
+* potatoes: List of potatoes to be collected by player.
+* obstacles: List of obstacles,whether they are walls or damaging.
+
 
 ### Methods
 *  Setup: initializes the game objects
+*  GetPotatoes: 
 
 # Character
 
