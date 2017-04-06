@@ -8,6 +8,7 @@ Contains the "View" portion of the code.
 * LoadEnvoronment: Loads a level into the game.
 * MainPage: Constructor for the class.
 * PageLoaded: Called when the page is first loaded.
+* StartGameButton_Click: Navigates to GamePage.
 
 # Game Controller 
 
@@ -16,15 +17,16 @@ Creates an instance of the Game Platform class and controls game play.
 ### Instance Variables
 
 * Level: The stage the player and enemies appear on.
-
-* CourseObjects: List of Walls, Platforms, and Damaging Objects on stage.
+* levelProgress: How many levels have been completed.
+* score: The player's current score.
+* GameOver: Boolean as to the game being completed in one way or another.
 
 ### Methods
-* AddToObjects: Adds a object to the list of model objects.
 * Deserialize: Loads the game from a game save file.
 * DisplayEnvironment: Displays the world.
-* DisplayHighscores: Shows the highscore list.
+* DisplayHighscores: Shows the high score list.
 * LevelProgressAdvance: Move to the newt level.
+* LevelSerialize: Saves the player's level progress separately from the Serialize method
 * Serialize: Saves the game state to a file.
 * UpdateScores: Adds a new score to the high score list.
 
@@ -41,8 +43,15 @@ Maintains the state of the game and tracks object locations and actions.
 
 
 ### Methods
-*  Setup: initializes the game objects
-*  GetPotatoes: 
+* Setup: initializes the game objects
+* GetPotatoes: returns the potatoes list.
+* GetEnemies: returns the enemies list.
+* GetHomer: returns the player variable
+* GetObstacles: returns the obstacles list.
+* PlaceObjects: places everything from platforms to potatoes on the model side of the game.
+* PlaceEnemies: places enemies on the model side of the game.
+* PlaceHomer: places Homer on the model side of the game.
+* ReturnPlayerPosition: returns one of the positions of the player (either x or y)
 
 # Character
 
@@ -50,28 +59,24 @@ The parent class that Homer and Enemy inherit from
 
 ### Instance Variables
 
-* LocationX: To be defined by children classes
-* LocationY: To be defined by children classes
+* positionX: To be defined by children classes
+* positionY: To be defined by children classes
 
 ### Methods
-*  Jump: To be defined by children classes
-*  Walk: To be defined by children classes
-
+* GetLocation: returns the current position of a character object.
 
 ## Homer
 
 The player's character, Ida Homer
 
 ### Instance Variables
-
-* LocationX: The x coordinate of the player.
-* LocationY: The y coordinate of the player.
+* None
 
 ### Methods
 *  Jump: Moves the player up and down.
 *  Walk: Moves the player left and right.
 *  Attack: Deals damage to enemies.
-*  Grab: Collects collectible objects.
+*  Grab: Collects collectible objects. ***NOT IMPLEMENTED YET***
 
 ## Enemy
 
