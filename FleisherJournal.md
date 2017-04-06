@@ -9,6 +9,12 @@
 |3/31|Worked on Game Design text specs with all haste|.42 hours (25 minutes)|  
 |4/4|Worked on Serialization/Deserialization implementation and bug fixes|1.5 hours|  
 |4/4|Synced VS with Github properly (this time) to update graphs as needed||
+|4/5|Updated Serialization test|1 hour|
+|4/5|Reworked instance variable class placement|.5 hours|
+|4/5|Finished potato class (reworks here too)|.75 hours|
+|4/5|Updated Wiki Game Design| .5 hours |
+|4/5|Reworked Serialization several times|3 hours|
+|4/5|Personal bug solving (personal accounts conflicting)|1 hour|
   
   
-Total: 5.17 hours
+Total: 13.42 hours
