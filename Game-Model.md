@@ -2,13 +2,36 @@
 
 # Main Page
 
-Contains the "View" portion of the code.
+* Contains the "View" portion of the code.
+
+# About Page
+
+* The about page.
+
+# EndScreen
+
+* The screen at the end of the game.
+
+# GamePage
+
+* The in-game screen
+
+# Help
+
+* The help screen
+
+# HighScore screen
+
+* The screen that displays the high scores
 
 ## Methods
-* LoadEnvoronment: Loads a level into the game.
+* LoadEnvironment: Loads a level into the game.
 * MainPage: Constructor for the class.
 * PageLoaded: Called when the page is first loaded.
 * StartGameButton_Click: Navigates to GamePage.
+
+
+
 
 # Game Controller 
 
@@ -52,6 +75,27 @@ Maintains the state of the game and tracks object locations and actions.
 * PlaceEnemies: places enemies on the model side of the game.
 * PlaceHomer: places Homer on the model side of the game.
 * ReturnPlayerPosition: returns one of the positions of the player (either x or y)
+
+# KeyboardState
+
+### Enum
+
+* KeyState: states if a key is up or down.
+
+### Instance Variables
+
+* KeyState W: State of the W key.
+* KeyState A: State of the A key.
+* KeyState S: State of the S key.
+* KeyState D: State of the D key.
+* KeyState Up: State of the Up key.
+* KeyState Left: State of the Left key.
+* KeyState Down: State of the Down key.
+* KeyState Right: State of the Right key.
+* KeyState E: State of the E key.
+* KeyState Space: State of the Space key.
+
+### Methods
 
 # Character
 
