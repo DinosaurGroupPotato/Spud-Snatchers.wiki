@@ -22,5 +22,8 @@ There are two main objects in the game: potatoes and obstacles. Potatoes will be
 ## Enemies
 Enemies will be placed throughout the level. All enemies will pace back and forth. Some more intelligent ones will spot Homer and try to navigate to him. When Homer comes in contact with a enemy, he will take damage and his health will be lowered. 
 
+## Cheat Mode
+Cheat mode is used for debugging and testing the game. It gives the player invincibility against the enemies and a higher jump. It can be activated by pressing the 'C' key.
+
 ## User Input
-The player will interact with the game menus by using the mouse to select and click buttons to navigate to different sections of the game. In-game, they will use the keyboard to control the movement of Homer. To walk left, the player will press the left arrow key or press the 'A' key. Similarly, walking right is accomplished by pressing the right arrow or 'D' key. Jumping can be performed by using the up arrow key or the 'W' key. To duck, the player can use the down arrow or the 'S' key. By pressing the 'E' key, the player can grab objects (mostly used to collect potatoes). The space bar is used to attack.
+The player will interact with the game menus by using the mouse to select and click buttons to navigate to different sections of the game. In-game, they will use the keyboard to control the movement of Homer. To walk left, the player will press the left arrow key or press the 'A' key. Similarly, walking right is accomplished by pressing the right arrow or 'D' key. Jumping can be performed by using the up arrow key or the 'W' key. To duck, the player can use the down arrow or the 'S' key. By pressing the 'E' key, the player can grab objects (mostly used to collect potatoes). The space bar is used to attack. Cheat mode can be activated by pressing the 'C' key.
