@@ -15,9 +15,10 @@ What features to implement, by who, and when.
 |--------------------|----------|----------|----------|
 |Help screen|Boye|Required|Incomplete|
 |High-score screen|Boye|Required|Incomplete|
+|High-score loading and saving|Boye|Required|Incomplete|
 |About screen|Boye|Required|Incomplete|
 |Cheat mode|Longacre|Required|Incomplete|
-|Level saving|Fleisher|Optional|Incomplete|
+|Level loading and saving|Fleisher|Optional|Incomplete|
 |Moving platforms|Longacre|Optional|Incomplete|
 |Bigger potatoes|Fleisher|Optional|Incomplete|
 |Poisonous potatoes|Fleisher|Optional|Incomplete|
