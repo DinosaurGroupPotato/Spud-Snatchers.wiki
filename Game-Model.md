@@ -106,12 +106,10 @@ Base class for the various obstacles in the game.
 An obstacle that the player cannot walk through.
 
 ### Instance Variables
-
-* LocationX: The x location of the obstacle center
-* LocationY: The y location of the obstacle center
+* none
 
 ### Methods
-*  GetLocation: returns the location of the obstacle.
+*  none
 
 ## Platform Obstacle
 
@@ -131,7 +129,7 @@ An obstacle that damages the player when he gets too close.
 * none
 
 ### Methods
-*  none
+* none
 
 # High Score
 
