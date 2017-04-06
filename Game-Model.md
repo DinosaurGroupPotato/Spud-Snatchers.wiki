@@ -52,6 +52,7 @@ Creates an instance of the Game Platform class and controls game play.
 * LevelSerialize: Saves the player's level progress separately from the Serialize method
 * Serialize: Saves the game state to a file.
 * UpdateScores: Adds a new score to the high score list.
+* IncreaseScore: Adds 20 points to the score.
 
 # Level
 
