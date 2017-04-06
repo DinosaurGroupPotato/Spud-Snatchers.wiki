@@ -8,7 +8,7 @@
 | 2017/30/03      | Worked on Design Document  | 0.5 |
 | 2017/31/03      | Worked on  Game Model, edited Game Specification, created High Score and High Score Input screens | 2.25 |
 | 2017/04/04      | Created art for platform, fryer (damaging object), potato, window, wall, crate; coded logic for walk and jump for alpha  | 1 hr 50 min |
-| 2017/XX/XX      | Templated  | XX |
+| 2017/XX/XX      | Created art for enemies standing and pacing; Homer jumping and collecting; added screen image to MainPage; added movement logic in Model and View; various other methods added  | 2.75 |
 | 2017/XX/XX      | Templated  | XX |
 | 2017/XX/XX      | Templated  | XX |
 | 2017/XX/XX      | Templated  | XX |
