@@ -4,6 +4,9 @@ Welcome to the Spud Snatchers wiki!
 ## Game Proposal
 * [[Proposal|Project-Proposal]]
 
+## Road Map
+* [[Road Map|Road-Map]]
+
 ## Alpha Phase
 [[Alpha Recording|https://youtu.be/Apm3-VxJyow]]
 
