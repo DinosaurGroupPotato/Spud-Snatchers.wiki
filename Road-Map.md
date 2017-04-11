@@ -16,7 +16,7 @@ What features to implement, by who, and when.
 |Jump and duck controls|Longacre|Required|Incomplete|
 |Help screen|Boye|Required|Incomplete|
 |High-score screen|Boye|Required|Incomplete|
-|High-score loading and saving|Boye|Required|Incomplete|
+|High-score loading and saving|Fleisher|Required|Incomplete|
 |About screen|Boye|Required|Incomplete|
 |Cheat mode|Longacre|Required|Incomplete|
 |Level loading and saving|Fleisher|Optional|Incomplete|
