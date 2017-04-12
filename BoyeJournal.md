@@ -10,7 +10,7 @@
 | 2017/04/04      | Created art for platform, fryer (damaging object), potato, window, wall, crate; coded logic for walk and jump for alpha  | 1.75|
 | 2017/04/05      | Created art for enemies standing and pacing; Homer jumping and collecting; added screen image to MainPage; added movement logic in Model and View; various other methods added  | 2.75 |
 | 2017/04/09      | Added static enemy images; implemented several movement update methods  | 45 |
-| 2017/04/11      | Added High Score, Help, and About screen navigation buttons, updated aforementioned screens, converted GameController to singleton  | 2.5 |
+| 2017/04/11      | Added High Score, Help, and About screen navigation buttons, updated aforementioned screens, converted GameController to singleton; implemented scoring method  | 2.5 |
 | 2017/XX/XX      | Templated  | XX |
 | 2017/XX/XX      | Templated  | XX |
 | 2017/XX/XX      | Templated  | XX |
