@@ -18,6 +18,7 @@
 |4/5|Attempted Movement error fixes| .15 hours|
 |4/5|Recored alpha video, wrote alpha README update|.5 hours|
 |4/11| Fixed Menu Button Size Bug|.5 hours|
+|4/11| Attempted adding sounds, specifically music (not pushed)|1 hour|
 |4/11| Worked on developing serialization algorithm and worked out some bugs|3 hours|
   
-Total: 17.57 hours
+Total: 18.57 hours
