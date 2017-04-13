@@ -22,5 +22,5 @@
 |4/11| Worked on developing serialization algorithm and worked out some bugs|3 hours|
 |4/12| Worked on Serialization, Implemented Potato collection and scoring |2 hours|
 |4/12| Worked on fixing various bugs, mainly jump logic at the end of time |2 hours|
-  
-Total: 22.57 hours
+|4/12| Updated README|2.4 minutes about|
+Total: 22.61 hours
