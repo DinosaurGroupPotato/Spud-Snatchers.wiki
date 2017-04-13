@@ -9,4 +9,6 @@
 |4/4/17|Began work on the view| 2.5|
 |4/5/17|Edited the road map wiki page, wrote view code to create lists of image widgets for displaying in-game items, wrote KeyboardState.cs for handling user input, implemented user input for moving Homer, and wrestled with Git| 8|
 |4/7/17|Fixed issues, fixed input code, edited wiki documents| 1|
-|Total Time Spent|  |15.5|
+|4/11/17|Started work on movement logic, specifically jump| 1|
+|4/12/17|Worked on jump and collision code, tried to create update methods for the objects in the game| 5|
+|Total Time Spent|  |22.5|
