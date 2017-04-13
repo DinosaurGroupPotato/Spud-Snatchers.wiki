@@ -6,7 +6,7 @@ What features to implement, by who, and when.
 |--------------------|----------|----------|----------|
 |Title screen|Boye|Required|Aplha Version Complete|
 |In-game screen|Longacre|Required|Alpha Version Complete|
-|Potato objects|Fleisher|Required|Incomplete|
+|Potato objects|Fleisher|Required|Alpha Version Complete|
 
 ## Beta (Due 4/12):
 |Feature:|Developer|Implementation|Status|
@@ -14,10 +14,10 @@ What features to implement, by who, and when.
 |Scoring|Boye|Required|Incomplete|
 |Potato objects are collectible by the player|Longacre|Required|Incomplete|
 |Jump and duck controls|Longacre|Required|Incomplete|
-|Help screen|Boye|Required|Incomplete|
-|High-score screen|Boye|Required|Incomplete|
+|Help screen|Boye|Required|Beta Version Complete|
+|High-score screen|Boye|Required|Beta Version Complete|
 |High-score loading and saving|Fleisher|Required|Incomplete|
-|About screen|Boye|Required|Incomplete|
+|About screen|Boye|Required|Beta Version Complete|
 |Cheat mode|Longacre|Required|Incomplete|
 |Level loading and saving|Fleisher|Optional|Incomplete|
 |Platforms|Longacre|Required|Incomplete|
