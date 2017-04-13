@@ -27,4 +27,4 @@
 | 2017/XX/XX      | Templated  | XX |
 | 2017/XX/XX      | Templated  | XX |
 
-Total 13 hours and 15 min
+Total 20.75 hrs
