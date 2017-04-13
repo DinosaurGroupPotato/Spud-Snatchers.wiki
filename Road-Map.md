@@ -11,23 +11,23 @@ What features to implement, by who, and when.
 ## Beta (Due 4/12):
 |Feature:|Developer|Implementation|Status|
 |--------------------|----------|----------|----------|
-|Scoring|Boye|Required|Incomplete|
-|Potato objects are collectible by the player|Longacre|Required|Incomplete|
+|Scoring|Boye|Required|Complete|
+|Potato objects are collectible by the player|Fleisher|Required|Complete|
 |Jump and duck controls|Longacre|Required|Incomplete|
 |Help screen|Boye|Required|Beta Version Complete|
 |High-score screen|Boye|Required|Beta Version Complete|
 |High-score loading and saving|Fleisher|Required|Incomplete|
 |About screen|Boye|Required|Beta Version Complete|
 |Cheat mode|Longacre|Required|Incomplete|
-|Level loading and saving|Fleisher|Optional|Incomplete|
 |Platforms|Longacre|Required|Incomplete|
 |Moving platforms|Longacre|Optional|Incomplete|
-|Bigger potatoes|Fleisher|Optional|Incomplete|
-|Poisonous potatoes|Fleisher|Optional|Incomplete|
+|Bigger potatoes|Fleisher|Optional|Complete|
+|Poisonous potatoes|Fleisher|Optional|Complete|
 
 ## Release Candidate (Due 4/19):
 |Feature:|Developer|Implementation|Status|
 |--------------------|----------|----------|----------|
+|Level loading and saving|Fleisher|Optional|Incomplete|
 |Sounds|Fleisher|Optional|Incomplete|
 |Animated characters|Boye|Optional|Incomplete|
 |Enemies|Fleisher|Optional|Incomplete|
