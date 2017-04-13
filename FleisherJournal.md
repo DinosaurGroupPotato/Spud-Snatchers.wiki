@@ -23,5 +23,5 @@
 |4/12| Worked on Serialization, Implemented Potato collection and scoring |2 hours|
 |4/12| Worked on fixing various bugs, mainly jump logic at the end of time, also recorded video|2 hours|
 |4/12| Updated README|2.4 minutes about|
-|4/12| Fixed Jumping Logic | .25 hours |
+|4/12| Fixed Jumping Logic | .25 hours |  
 Total: 22.86 hours
