@@ -12,8 +12,8 @@
 | 2017/04/09      | Added static enemy images; implemented several movement update methods  | 0.75 |
 | 2017/04/11      | Added High Score, Help, and About screen navigation buttons, updated aforementioned screens, converted GameController to singleton; implemented scoring method  | 2.5 |
 | 2017/04/12      | Finished game screens and navigation; GUI debugging and polishing; added more image resources; coded from in-game to end screen; added time display; added basic scoring methods | 3.75 |
-| 2017/XX/XX      | Templated  | XX |
-| 2017/XX/XX      | Templated  | XX |
+| 2017/XX/XX      | Platforms and wall added; fixed score code issue  | 0.5 |
+| 2017/XX/XX      | Implemented page navigation parameter passing for End Screen and High Score screen; updated GameOver logic implementation  | 1 |
 | 2017/XX/XX      | Templated  | XX |
 | 2017/XX/XX      | Templated  | XX |
 | 2017/XX/XX      | Templated  | XX |
