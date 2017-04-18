@@ -11,4 +11,6 @@
 |4/7/17|Fixed issues, fixed input code, edited wiki documents| 1|
 |4/11/17|Started work on movement logic, specifically jump| 1|
 |4/12/17|Worked on jump and collision code, tried to create update methods for the objects in the game| 5|
-|Total Time Spent|  |22.5|
+|4/16/17|Updated GameController to singleton, added enumerations for states| .5|
+|4/17/17|Fixed keyboard input, collision logic| 1.5|
+|Total Time Spent|  |24.5|
