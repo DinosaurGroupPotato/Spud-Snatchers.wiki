@@ -14,7 +14,7 @@
 | 2017/04/12      | Finished game screens and navigation; GUI debugging and polishing; added more image resources; coded from in-game to end screen; added time display; added basic scoring methods | 3.75 |
 | 2017/04/16      | Platforms and wall added; fixed score code issue  | 0.5 |
 | 2017/04/17      | Implemented page navigation parameter passing for End Screen and High Score screen; updated GameOver logic implementation  | 1 |
-| 2017/XX/XX      | Templated  | XX |
+| 2017/04/18      | Fixed End Screen; implemented Time and Score passing to End and High Score Screens; created additional new game in same session feature; added Actual Help Screen  | 2.75 |
 | 2017/XX/XX      | Templated  | XX |
 | 2017/XX/XX      | Templated  | XX |
 | 2017/XX/XX      | Templated  | XX |
