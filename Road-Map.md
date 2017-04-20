@@ -27,7 +27,7 @@ What features to implement, by who, and when.
 |Platforms|Longacre|Required|Complete|
 |High-score loading and saving|Fleisher|Required|Incomplete|
 |Moving platforms|Longacre|Optional|Incomplete|
-|Level loading and saving|Fleisher|Optional|Incomplete|
+|Level loading and saving|Fleisher|Optional|Complete, yet buggy|
 |Sounds|Fleisher|Optional|Incomplete|
 |Animated characters|Boye|Optional|Incomplete|
 |Enemies|Fleisher|Optional|Complete|
