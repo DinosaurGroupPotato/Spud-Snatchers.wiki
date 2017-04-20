@@ -15,6 +15,6 @@
 | 2017/04/16      | Platforms and wall added; fixed score code issue  | 0.5 |
 | 2017/04/17      | Implemented page navigation parameter passing for End Screen and High Score screen; updated GameOver logic implementation  | 1 |
 | 2017/04/18      | Fixed End Screen; implemented Time and Score passing to End and High Score Screens; created additional new game in same session feature; added Actual Help Screen  | 2.75 |
-| 2017/04/19      | Added player name entry on End Screen; added name, score, and time display to High Score Screen; researched and attempted to implement (unsuccessfully) animated images; code freeze debugging  | 2.75 |
+| 2017/04/19      | Added player name entry on End Screen; added name, score, and time display to High Score Screen; researched and attempted to implement (unsuccessfully) animated images and walk left and right images; code freeze debugging  | 2.75 |
 
 Total 27.75 hrs
