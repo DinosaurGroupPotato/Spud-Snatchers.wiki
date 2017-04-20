@@ -29,5 +29,5 @@
 |4/19| Finished level serialization, worked on unit tests| 4 + 1 hours|
 |4/19| Fixed collision logic, homer image switching bugs| .5 hours|
 |4/19| Reproduced former ninja bug (platform and ceiling hang) |.1 hours|
-|4/19| recorded video, updated README |.25 hours|
-Total:| 32.11 hours
+|4/19| recorded video, updated README |.35 hours|
+Total:| 32.21 hours
