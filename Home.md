@@ -8,9 +8,9 @@ Welcome to the Spud Snatchers wiki!
 * [[Road Map|Road-Map]]
 
 ## Recordings
-[[Alpha Recording|https://youtu.be/Apm3-VxJyow]]
-[[Beta Recording|https://youtu.be/HIJHsAU-sLo]]
-[[Release Candidate Recording| ]]
+*[[Alpha Recording|https://youtu.be/Apm3-VxJyow]]
+*[[Beta Recording|https://youtu.be/HIJHsAU-sLo]]
+*[[Release Candidate Recording| ]]
 ## Game Design
 * [[Game Specification|Game-Specification]]
 * [[Design|Design]]
