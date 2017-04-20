@@ -24,4 +24,10 @@
 |4/12| Worked on fixing various bugs, mainly jump logic at the end of time, also recorded video|2 hours|
 |4/12| Updated README|2.4 minutes about|
 |4/12| Fixed Jumping Logic | .25 hours |  
-Total:| 22.86 hours
+|4/17|Worked on Serialization|2 hours|
+|4/18|Worked on Serialization with progress|1.5 hour|
+|4/19| Finished level serialization, worked on unit tests| 4 + 1 hours|
+|4/19| Fixed collision logic, homer image switching bugs| .5 hours|
+|4/19| Reproduced former ninja bug (platform and ceiling hang) |.1 hours|
+|4/19| recorded video, updated README |.25 hours|
+Total:| 32.11 hours
