@@ -13,24 +13,24 @@ What features to implement, by who, and when.
 |--------------------|----------|----------|----------|
 |Scoring|Boye|Required|Complete|
 |Potato objects are collectible by the player|Fleisher|Required|Complete|
-|Jump and duck controls|Longacre|Required|Incomplete|
 |Help screen|Boye|Required|Beta Version Complete|
 |High-score screen|Boye|Required|Beta Version Complete|
-|High-score loading and saving|Fleisher|Required|Incomplete|
 |About screen|Boye|Required|Beta Version Complete|
-|Cheat mode|Longacre|Required|Incomplete|
-|Platforms|Longacre|Required|Incomplete|
-|Moving platforms|Longacre|Optional|Incomplete|
 |Bigger potatoes|Fleisher|Optional|Complete|
 |Poisonous potatoes|Fleisher|Optional|Complete|
 
 ## Release Candidate (Due 4/19):
 |Feature:|Developer|Implementation|Status|
 |--------------------|----------|----------|----------|
+|Jump and duck controls|Longacre|Required|Complete|
+|Cheat mode|Longacre|Required|Complete|
+|Platforms|Longacre|Required|Complete|
+|High-score loading and saving|Fleisher|Required|Incomplete|
+|Moving platforms|Longacre|Optional|Incomplete|
 |Level loading and saving|Fleisher|Optional|Incomplete|
 |Sounds|Fleisher|Optional|Incomplete|
 |Animated characters|Boye|Optional|Incomplete|
-|Enemies|Fleisher|Optional|Incomplete|
+|Enemies|Fleisher|Optional|Complete|
 |Cross-platform|Longacre|Optional|Incomplete|
 |Networked multiplayer|Boye|Optional|Incomplete|
 |Ladders|Fleisher|Optional|Incomplete|
