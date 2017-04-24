@@ -18,4 +18,4 @@
 | 2017/04/19      | Added player name entry on End Screen; added name, score, and time display to High Score Screen; researched and attempted to implement (unsuccessfully) animated images and walk left and right images; code freeze debugging  | 2.75 |
 | 2017/04/23      | Added comments to all but xaml screen pages and serialization-related methods and classes  | 0.5 |
 
-Total 27.75 hrs
+Total 28.25 hrs
