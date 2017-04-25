@@ -16,4 +16,5 @@
 |4/18/17|Tried to implement collision logic, and was unsuccessful|3|
 |4/19/17|Fixed collision, worked on cheat mode, collecting potatoes and interacting with enemies, and edited wiki documents| 4|
 |4/23/17|Fixed game speed bug, worked on potato collision and updating graphics| 2|
-|Total Time Spent|  |32.5|
+|4/24/17|Fixed some collision, worked on graphics, commented code, and worked on wiki| 4|
+|Total Time Spent|  |36.5|
