@@ -17,5 +17,5 @@
 | 2017/04/18      | Fixed End Screen; implemented Time and Score passing to End and High Score Screens; created additional new game in same session feature; added Actual Help Screen  | 2.75 |
 | 2017/04/19      | Added player name entry on End Screen; added name, score, and time display to High Score Screen; researched and attempted to implement (unsuccessfully) animated images and walk left and right images; code freeze debugging  | 2.75 |
 | 2017/04/23      | Added comments to all but xaml screen pages and serialization-related methods and classes; attempted to debug High Score Screen  | 1.5 |
-
-Total 29.25 hrs
+| 2017/04/23      | Continued attempt to debug High Score Screen  | 0.5 |
+Total 30 hrs
