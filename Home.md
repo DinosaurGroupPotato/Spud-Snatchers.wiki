@@ -10,7 +10,7 @@ Welcome to the Spud Snatchers wiki!
 ## Recordings
 *[[Alpha Recording|https://youtu.be/Apm3-VxJyow]]
 *[[Beta Recording|https://youtu.be/HIJHsAU-sLo]]
-*[[Release Candidate Recording| ]]
+*[[Release Recording|https://youtu.be/L2n45iyyOZ0]]
 ## Game Design
 * [[Game Specification|Game-Specification]]
 * [[Design|Design]]
